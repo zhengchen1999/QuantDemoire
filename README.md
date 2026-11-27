@@ -1,5 +1,5 @@
 # [NeurIPS 2026] QuantDemoire: Quantization with Outlier Aware for Image Demoiréing
-[Zheng Chen](https://zhengchen1999.github.io/), [Kewei Zhang](https://github.com/Pushazf), [Xiaoyang Liu](https://xyliu339.github.io/), Weihang Zhang, Mengfan Wang, Yifan Fu, and [Yulun Zhang](http://yulunzhang.com/), "QuantDemoire: Quantization with Outlier Aware for Image Demoiréing", NeurIPS 2026
+[Zheng Chen](https://zhengchen1999.github.io/), [Kewei Zhang](https://github.com/Pushazf), [Xiaoyang Liu](https://xyliu339.github.io/), Kai Liu, Weihang Zhang, Mengfan Wang, Yifan Fu, and [Yulun Zhang](http://yulunzhang.com/), "QuantDemoire: Quantization with Outlier Aware for Image Demoiréing", NeurIPS 2026
 
 
 
@@ -109,7 +109,7 @@ If you find the code helpful in your research or work, please cite our work.
 ```bibtex
 @inproceedings{chen2026quantdemoire,
     title={QuantDemoire: Quantization with Outlier Aware for Image Demoiréing},
-    author={Chen, Zheng and Zhang, Kewei and Liu, Xiaoyang and Zhang, Weihang and Wang, Mengfan and Fu, Yifan and Zhang, Yulun},
+    author={Chen, Zheng and Zhang, Kewei and Liu, Xiaoyang and Liu, Kai and Zhang, Weihang and Wang, Mengfan and Fu, Yifan and Zhang, Yulun},
     booktitle={NeurIPS},
     year={2026}
 }
